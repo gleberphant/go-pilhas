@@ -7,6 +7,11 @@ type Stack[T any] struct {
 	itens []T
 }
 
+// criar uma nova pilha
+func NewStack[T any]() *Stack[T] {
+	return &Stack[T]{}
+}
+
 // inserir um novo item na pilha
 func (s *Stack[T]) Push(item T) {
 	s.itens = append(s.itens, item)
