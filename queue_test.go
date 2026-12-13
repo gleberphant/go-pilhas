@@ -1,4 +1,4 @@
-package stack
+package gopilhas
 
 import (
 	"fmt"
