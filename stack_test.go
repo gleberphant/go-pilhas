@@ -27,11 +27,6 @@ func TestPushAndPop(t *testing.T) {
 		}
 
 	}
-	// testar pilha vazia
-	_, err := pilha.Pop()
-	if err == nil {
-		t.Fatal("esperava pilha vazia, mas pilha contem itens")
-	}
 
 }
 

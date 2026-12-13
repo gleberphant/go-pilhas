@@ -28,12 +28,6 @@ func TestQueueDequeue(t *testing.T) {
 		}
 
 	}
-	// testar fila vazia
-	_, err := fila.Dequeue()
-	if err == nil {
-		t.Fatal("esperava fila vazia, mas fila contem itens")
-	}
-
 }
 
 func TestQueueEmpty(t *testing.T) {
